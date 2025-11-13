@@ -25,6 +25,7 @@ namespace TextFile
                 string.IsNullOrWhiteSpace(txtFirstName.Text) ||
                 string.IsNullOrWhiteSpace(txtMiddleName.Text) ||
                 string.IsNullOrWhiteSpace(txtAge.Text) ||
+                string.IsNullOrWhiteSpace(txtContactNo.Text) ||
                 cbGender.SelectedIndex == -1 ||
                 cbProgram.SelectedIndex == -1)
             {
@@ -37,8 +38,10 @@ namespace TextFile
             "Student No.: " + txtStudentNo.Text,
             "Full Name: " + txtLastName.Text + ", " + txtFirstName.Text + " " + txtMiddleName.Text,
             "Age: " + txtAge.Text,
+            "Birthday: " + dtpBirthday.Value.ToShortDateString(),
             "Gender: " + cbGender.SelectedItem.ToString(),
-            "Program: " + cbProgram.SelectedItem.ToString()
+            "Program: " + cbProgram.SelectedItem.ToString(),
+            "Contact No.: " + txtContactNo.Text
         };
 
             string fileName = txtStudentNo.Text + ".txt";
@@ -69,6 +72,8 @@ namespace TextFile
             txtAge.Clear();
             cbGender.SelectedIndex = -1;
             cbProgram.SelectedIndex = -1;
+            dtpBirthday.Value = DateTime.Now;
+            txtContactNo.Clear();
         }
 
         private void FrmRegistration_Load(object sender, EventArgs e)
