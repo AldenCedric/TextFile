@@ -82,9 +82,9 @@ namespace TextFile
             cbGender.Items.Add("Male");
             cbGender.Items.Add("Female");
 
-            cbProgram.Items.Add("Bachelor of Science in Information Technology");
-            cbProgram.Items.Add("Bachelor of Science in Computer Science");
-            cbProgram.Items.Add("Bachelor of Science in Information Systems");
+            cbProgram.Items.Add("BSIT");
+            cbProgram.Items.Add("BSCS");
+            cbProgram.Items.Add("BSIS");
         }
     }
 }
